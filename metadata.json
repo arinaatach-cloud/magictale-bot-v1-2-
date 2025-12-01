@@ -1,0 +1,5 @@
+{
+  "name": "MagicTale Bot V1-1",
+  "description": "A Telegram-style web app that generates personalized fairy tales using Gemini AI. Features customizable heroes, themes, and difficulty levels.",
+  "requestFramePermissions": []
+}
